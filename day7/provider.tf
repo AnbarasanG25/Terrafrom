@@ -12,6 +12,6 @@ terraform{
 
 provider "azurerm" {
   features {}
-  subscription_id                 = "fc2edf11-2853-4e4c-ac32-50bbf1e890ec"
+  subscription_id                 = ""
   resource_provider_registrations = "none"
 }
