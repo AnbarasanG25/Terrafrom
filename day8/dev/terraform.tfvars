@@ -1,0 +1,6 @@
+rgname                 = "dev-anbu-rg"
+service_principal_name = "dev-anbu-spn"
+keyvault_name          = "dev-anbu-kv-101"
+SUB_ID = ""
+cluster_name = "dev-anbu-cluster"
+node_pool_name = "devnp"
