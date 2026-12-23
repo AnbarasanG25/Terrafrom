@@ -1,0 +1,6 @@
+rgname                 = "stage-anbu-rg"
+service_principal_name = "stage-anbu-spn"
+keyvault_name          = "stage-anbu-kv-101"
+SUB_ID = ""
+node_pool_name = "stagenp"
+cluster_name = "stage-anbu-cluster"
